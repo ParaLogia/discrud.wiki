@@ -1,6 +1,6 @@
 # Minumum Viable Product (MVP) Tiers
 
-### 1. New account creation, login, and guest/demo login (2 days)
+### 1. New account creation, login, and guest/demo login (1.5 days)
   + Registration with email/username
   + Login and logout functionality with demo user
   + Unregistered users cannot do anything
@@ -16,7 +16,7 @@
   + Server members can post/edit messages
   + Server owner can delete messages
   + Member list will show usernames of all server members
-  + *Mini-bonus:** Server owner can kick members from the server
+  + **Mini-bonus:** Server owner can kick members from the server
 
 ### 5. Channels within servers (1 day)
   + Server owner can create/edit/remove additional channels
