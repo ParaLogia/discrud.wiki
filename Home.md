@@ -1,5 +1,5 @@
 Welcome to the Discrud wiki!
 
 # Design Documents
-+ [MVPs](mvps)
++ [MVP Tiers](mvp-tiers)
 + [Schema](schema)
