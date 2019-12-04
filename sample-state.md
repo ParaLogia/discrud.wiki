@@ -78,6 +78,7 @@
     }
   },
   "ui": {
+    "currentUser": 3,
     "currentServer": 1,
     "currentChannel": 2,
     "onlineUsers": [
