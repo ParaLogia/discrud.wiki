@@ -78,7 +78,6 @@
     }
   },
   "ui": {
-    "currentUser": 3,
     "currentServer": 1,
     "currentChannel": 2,
     "onlineUsers": [
@@ -96,4 +95,4 @@
     + Channels in the current server
     + Messages in the current channel
     + Users that are members of the current server
-+ I have not accounted for DMs yet
++ I have not accounted for user auth or DMs yet
