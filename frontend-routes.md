@@ -12,6 +12,8 @@
    + `Register`
  + `/channels/@me`
    + `DMIndex`
+ + `/channels/@me/:dmId`
+   + `DMShow`
  + `/channels/:serverId/:channelId`
    + `ChannelShow`
 
