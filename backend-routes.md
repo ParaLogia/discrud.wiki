@@ -5,8 +5,7 @@
 
 ## API Endpoints
 ### `users`
- + `GET /api/servers/:server_id/users` - gets all members of a server, with just basic data (e.g. username)
- + `GET /api/users/:id` - gets more specific data for a given user
+ + `GET /api/users/:id` - gets a given user
  + `POST /api/users/` - register
 
 ### `session`
@@ -15,6 +14,10 @@
 
 ### `servers`
  + `GET /api/servers` - gets all servers that the current user is a member of
+   + loads specific data for the _first_ server of the list, including:
+       + users that are members of the server
+       + channels of the server
+       + messages of the _first_ channel of the server
  + `GET /api/servers/:id` - gets a specific server, including channels
  + `POST /api/servers` - create a new server
  + `PATCH /api/servers/:id` - edit a server
@@ -22,14 +25,14 @@
  + `GET /api/servers/search?query=QUERY_STRING` - searches all servers with a given query string
  
 ### `channels`
- + `GET /api/servers/:server_id/channels` - gets all channels of a given server
- + `GET /api/channels/:id` - gets a specific channel, including messages
+ + ~~`GET /api/servers/:server_id/channels` - gets all channels of a given server~~
+ + `GET /api/channels/:id` - gets a specific channel, including messages (Bonus: limit to a time range)
  + `POST /api/servers/:server_id/channels` - create a new channel
  + `PATCH /api/channels/:id` - edit a channel
  + `DELETE /api/channels/:id` - delete a channel
 
 ### `messages`
- + `GET /api/channels/:channel_id/messages` - gets all messages of a given channel (Bonus: limit to a time range)
+ + ~~`GET /api/channels/:channel_id/messages` - gets all messages of a given channel~~
  + `POST /api/channels/:channel_id/messages` - post a message to the given channel
  + `PATCH /api/messages/:id` - edit a message
  + `DELETE /api/messages/:id` - delete a message
@@ -37,3 +40,15 @@
 ### `memberships`
  + `POST /api/servers/:server_id/memberships` - joins a given server as the current user
  + `DELETE /api/memberships/:id` - leaves a given server as the current user
+
+### `invitations`
+ + `POST /api/invitations` - creates an invitation (data includes a user and a server)
+ + `DELETE /api/invitations/:id` - deletes an invitation
+
+## Notes
+ + I crossed out a few redundant routes, but I don't know if they should be preferred for semantic names
+    + `GET /api/servers/:server_id/channels` would fetch a subset of `GET /api/servers/:id`
+    + `GET /api/channels/:channel_id/messages` would fetch a subset of `GET /api/channels/:id`
+ + If implemented poorly, the initial load for a server would involve three chained fetches:
+    + `GET /api/servers` -> `GET /api/servers/:id` -> `GET /api/channels/:id/`
+    + A possible solution is including the nested data  
