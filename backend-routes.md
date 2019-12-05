@@ -51,4 +51,4 @@
     + `GET /api/channels/:channel_id/messages` would fetch a subset of `GET /api/channels/:id`
  + If implemented poorly, the initial load for a server would involve three chained fetches:
     + `GET /api/servers` -> `GET /api/servers/:id` -> `GET /api/channels/:id/`
-    + A possible solution is including the nested data  
+    + The additional data sent in `GET /api/servers/` should alleviate that bottleneck
