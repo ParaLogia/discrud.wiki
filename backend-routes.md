@@ -13,12 +13,12 @@
  + `DELETE /api/session/` - logout
 
 ### `servers`
+ + `GET /api/servers/:id` - gets a specific server
+   + includes users that are members of the server
+   + includes channels of the server
+   + includes messages of the _first_ channel of the server
  + `GET /api/servers` - gets all servers that the current user is a member of
-   + loads specific data for the _first_ server of the list, including:
-       + users that are members of the server
-       + channels of the server
-       + messages of the _first_ channel of the server
- + `GET /api/servers/:id` - gets a specific server, including channels
+   + includes more specific data for the _first_ server of the list (consult the points from `GET /api/servers/:id`)
  + `POST /api/servers` - create a new server
  + `PATCH /api/servers/:id` - edit a server
  + `DELETE /api/server/:id` - delete a server
@@ -49,6 +49,7 @@
  + I crossed out a few redundant routes, but I don't know if they should be preferred for semantic names
     + `GET /api/servers/:server_id/channels` would fetch a subset of `GET /api/servers/:id`
     + `GET /api/channels/:channel_id/messages` would fetch a subset of `GET /api/channels/:id`
- + If implemented poorly, the initial load for a server would involve three chained fetches:
+ + If implemented poorly, the initial load for a logged-in user would involve three chained fetches:
     + `GET /api/servers` -> `GET /api/servers/:id` -> `GET /api/channels/:id/`
     + The additional data sent in `GET /api/servers/` should alleviate that bottleneck
+    + Similarly, the additional data in `GET /api/servers/:id` should allow faster loading of a server also.
