@@ -13,7 +13,7 @@
  + `/channels/@me`
    + `DMIndex`
  + `/channels/:serverId/:channelId`
-   + `App`
+   + `ChannelShow`
 
 ## Notes
  + The following will be rendered for every route except `/`, `/login`, and `/register`
