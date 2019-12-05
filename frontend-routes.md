@@ -19,8 +19,8 @@
  + The following will be rendered for every route except `/`, `/login`, and `/register`
      + `Header`
      + `Sidebar`
-       + `ServerNav`
-       + `ChannelNav`
+       + `ServerIndex`
+       + `ChannelIndex`
  + Of the remaining routes, every route except `/channels/@me` will render
     + `ChatBox`
  + This may all be subject to change
