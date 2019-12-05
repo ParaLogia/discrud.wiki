@@ -1,0 +1,26 @@
+## Components
+ + `Root`
+   + `App`
+     + (main component)
+
+## Frontend Routes
+ + `/`
+   + `Splash`
+ + `/login` 
+   + `Login`
+ + `/register`
+   + `Register`
+ + `/channels/@me`
+   + `DMIndex`
+ + `/channels/:serverId/:channelId`
+   + `App`
+
+## Notes
+ + The following will be rendered for every route except `/`, `/login`, and `/register`
+     + `Header`
+     + `Sidebar`
+       + `ServerNav`
+       + `ChannelNav`
+ + Of the remaining routes, every route except `/channels/@me` will render
+    + `ChatBox`
+ + This may all be subject to change
