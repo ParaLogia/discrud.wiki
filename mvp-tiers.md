@@ -32,7 +32,11 @@
 
 ### 7. A production README (0.5 days)
 
-### Bonus. Assignable Roles
+### Bonus 1. Assignable Roles
   + Server owner can assign admin roles to server members
   + Admins can use powers normally available only to server owners
   + The server owner cannot be kicked from the server
+
+### Bonus 2. Private/Temporary Invitations
+  + Members can generate temporary invitation links that expire after some time
+  + They can be private (for one user only) or general
