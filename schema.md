@@ -77,8 +77,6 @@
 + `user_id` references `users`
 + index on `[user_id, server_id], unique: true`
 
-
-
 ## `invitations` (Bonus 2 only)
 
 | data type | column name | details               |
@@ -97,6 +95,8 @@
 + index on `token, unique: true`
 + used for temporary invitations
 + invitee_id used for private invitations; allow null for general invitations 
+
+***
 
 ## Notes
 + `servers#is_private` won't come into play until private servers are introduced
