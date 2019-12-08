@@ -79,8 +79,8 @@
   },
   "ui": {
     "modal": {
-      ...
-    }
+      
+    },
     "currentServer": 1,
     "currentChannel": 2,
     "onlineUsers": [
@@ -105,8 +105,9 @@
     + Confirmation popup for joining a server
     + Confirmation popup for deleting a server/channel/message
     + User popup (with link to start a DM)
-    + Message/Channel context menu: Edit, Delete
+    + Message/channel context menu: Edit, Delete
     + Server context menu: Leave
-    + Server/channel/message edit forms (might try fancy inline message-editing as a mini-bonus)
+    + Server/channel create/edit forms
+    + Message edit form (alternative: edit messages in-line like the real Discord--might be a mini-bonus)
     + User context menu: Kick, Assign Role (bonuses only)
   + I haven't accounted for DMs yet
