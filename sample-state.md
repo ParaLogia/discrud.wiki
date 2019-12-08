@@ -81,6 +81,7 @@
     "modal": {
       
     },
+    "loading": false,
     "currentServer": 1,
     "currentChannel": 2,
     "onlineUsers": [
@@ -89,7 +90,10 @@
     ]
   },
   "errors": {
-    "session": []
+    "session": [],
+    "serverForm": [],
+    "channelForm": [],
+    "chat": []
   }
 }
 ```
