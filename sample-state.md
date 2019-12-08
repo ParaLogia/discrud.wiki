@@ -9,7 +9,8 @@
         "name": "Programming Hangout",
         "description": "Lorem ipsum",
         "owner_id": 1,
-        "is_private": false
+        "is_private": false,
+        "channel_ids": [1, 2, 4]
       },
       "2": {
         "id": 2,
@@ -17,6 +18,7 @@
         "description": "Lorem ipsum dolor",
         "owner_id": 3,
         "is_private": false
+        "channel_ids": [3, 5]
       }  
     },
     "users": {
@@ -39,18 +41,21 @@
         "server_id": 1,
         "name": "general",
         "description": "Lorem ipsum"
+        "message_ids": [1, 2, 4, 8]
       },
       "2": {
         "id": 2,
         "server_id": 1,
         "name": "ruby",
         "description": "Lorem ipsum dolorem"
+        "message_ids": [3, 5, 11]
       },
       "4": {
         "id": 4,
         "server_id": 1,
         "name": "javascript",
         "description": "Lorem ipsum dolor"
+        "message_ids": [6, 7, 10, 13]
       }
     },
     "messages": {
@@ -84,10 +89,7 @@
     "loading": false,
     "currentServer": 1,
     "currentChannel": 2,
-    "onlineUsers": [
-      2, 
-      3
-    ]
+    "onlineUsers": [2, 3]
   },
   "errors": {
     "session": [],
