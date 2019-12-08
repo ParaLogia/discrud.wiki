@@ -78,6 +78,9 @@
     }
   },
   "ui": {
+    "modal": {
+      ...
+    }
     "currentServer": 1,
     "currentChannel": 2,
     "onlineUsers": [
@@ -92,10 +95,18 @@
 ```
 
 ## Notes
-+ To save space, the entities in front end state will be limited to:
+  + To save space, the entities in front end state will be limited to:
     + Servers of which the current user is a member
     + Channels in the current server
     + Messages in the current channel
     + Users that are members of the current server
-+ Unsure whether `currentServer` and `currentChannel` belong under `ui` or `entities` or another key
-+ I have not accounted for DMs yet
+  + Unsure whether `currentServer` and `currentChannel` belong under `ui`, `entities`, or some other key
+  + Possible modal views:
+    + Confirmation popup for joining a server
+    + Confirmation popup for deleting a server/channel/message
+    + User popup (with link to start a DM)
+    + Message/Channel context menu: Edit, Delete
+    + Server context menu: Leave
+    + Server/channel/message edit forms (might try fancy inline message-editing as a mini-bonus)
+    + User context menu: Kick, Assign Role (bonuses only)
+  + I haven't accounted for DMs yet
