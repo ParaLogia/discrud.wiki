@@ -85,7 +85,9 @@
       3
     ]
   },
-  "errors": []
+  "errors": {
+    "session": []
+  }
 }
 ```
 
@@ -95,4 +97,5 @@
     + Channels in the current server
     + Messages in the current channel
     + Users that are members of the current server
-+ I have not accounted for user auth or DMs yet
++ Unsure whether `currentServer` and `currentChannel` belong under `ui` or `entities` or another key
++ I have not accounted for DMs yet
