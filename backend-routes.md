@@ -41,15 +41,15 @@
  + `POST /api/servers/:server_id/memberships` - joins a given server as the current user
  + `DELETE /api/memberships/:id` - leaves a given server as the current user
 
-### `invitations`
+### `invitations` (Bonus 2 only)
  + `POST /api/invitations` - creates an invitation (data includes a user and a server)
  + `DELETE /api/invitations/:id` - deletes an invitation
 
 ## Notes
- + I crossed out a few redundant routes, but I don't know if they should be preferred for semantic names
+ + I crossed out a few redundant routes, can't think of a strong reason to implement them
     + `GET /api/servers/:server_id/channels` would fetch a subset of `GET /api/servers/:id`
     + `GET /api/channels/:channel_id/messages` would fetch a subset of `GET /api/channels/:id`
  + If implemented poorly, the initial load for a logged-in user would involve three chained fetches:
     + `GET /api/servers` -> `GET /api/servers/:id` -> `GET /api/channels/:id/`
-    + The additional data sent in `GET /api/servers/` should alleviate that bottleneck
-    + Similarly, the additional data in `GET /api/servers/:id` should allow faster loading of a server also.
+    + The additional data sent in `GET /api/servers/` should prevent that
+    + Similarly, the additional data in `GET /api/servers/:id` should make switching servers more responsive
