@@ -28,15 +28,18 @@
     "users": {
       "1": {
         "id": 1,
-        "username": "Doggyon"
+        "username": "Doggyon",
+        "imageUrl": "/images/avatars/1-aeFv43nwe.png"
       },
       "2": {
         "id": 2,
-        "username": "Minimini"
+        "username": "Minimini",
+        "imageUrl": "/images/avatars/2-b743HaAne.png"
       },
       "3": {
         "id": 3,
-        "username": "Halfwynn"
+        "username": "Halfwynn",
+        "imageUrl": "/images/avatars/3-weBaw42az.png"
       }
     },
     "channels": {
