@@ -8,17 +8,21 @@
         "id": 1,
         "name": "Programming Hangout",
         "description": "Lorem ipsum",
-        "owner_id": 1,
-        "is_private": false,
-        "channel_ids": [1, 2, 4]
+        "ownerId": 1,
+        "isPrivate": false,
+        "inviteToken": "aB4fwqVzg",
+        "channelIds": [1, 2, 4],
+        "userIds": [1, 2, 3]
       },
       "2": {
         "id": 2,
         "name": "Memes",
         "description": "Lorem ipsum dolor",
-        "owner_id": 3,
-        "is_private": false,
-        "channel_ids": [3, 5]
+        "ownerId": 3,
+        "isPrivate": false,
+        "inviteToken": "nbEr9Wqd",
+        "channelIds": [3, 5],
+        "userIds": [1, 3, 4, 5]
       }  
     },
     "users": {
@@ -38,45 +42,45 @@
     "channels": {
       "1": {
         "id": 1,
-        "server_id": 1,
+        "serverId": 1,
         "name": "general",
         "description": "Lorem ipsum",
-        "message_ids": [1, 2, 4, 8]
+        "messageIds": [1, 2, 4, 8]
       },
       "2": {
         "id": 2,
-        "server_id": 1,
+        "serverId": 1,
         "name": "ruby",
         "description": "Lorem ipsum dolorem",
-        "message_ids": [3, 5, 11]
+        "messageIds": [3, 5, 11]
       },
       "4": {
         "id": 4,
-        "server_id": 1,
+        "serverId": 1,
         "name": "javascript",
         "description": "Lorem ipsum dolor",
-        "message_ids": [6, 7, 10, 13]
+        "messageIds": [6, 7, 10, 13]
       }
     },
     "messages": {
       "3": {
         "id": 3,
-        "channel_id": 2,
-        "author_id": 2,
+        "channelId": 2,
+        "authorId": 2,
         "body": "I love rubies",
         "created_at": "2019-12-02 14:32:19.435"
       },
       "5": {
         "id": 5,
-        "channel_id": 2,
-        "author_id": 1,
+        "channelId": 2,
+        "authorId": 1,
         "body": "You rube",
         "created_at": "2019-12-02 14:39:19.511"
       },
       "11": {
         "id": 11,
-        "channel_id": 2,
-        "author_id": 3,
+        "channelId": 2,
+        "authorId": 3,
         "body": "lol",
         "created_at": "2019-12-02 14:41:19.757"
       },
