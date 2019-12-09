@@ -6,13 +6,15 @@
 |-----------|-----------------|-----------------------|
 | integer   | id              | not null, primary key |
 | string    | username        | not null              |
+| integer   | tag             | not null              |
 | string    | email           | not null              |
 | string    | password_digest | not null              |
 | string    | session_token   | not null              |
+| string    | image_url       |                       |
 | datetime  | created_at      | not null              |
 | datetime  | updated_at      | not null              |
 
-+ index on `username, unique: true`
++ index on `[username, tag], unique: true`
 + index on `email, unique: true`
 + index on `session_token, unique: true`
 
