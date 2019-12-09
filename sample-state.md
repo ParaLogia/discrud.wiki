@@ -103,6 +103,9 @@
     "serverForm": [],
     "channelForm": [],
     "chat": []
+  },
+  "session": {
+    "currentUserId": 2
   }
 }
 ```
