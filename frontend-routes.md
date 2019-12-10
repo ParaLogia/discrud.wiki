@@ -7,9 +7,9 @@
  + `/`
    + `Splash`
  + `/login` 
-   + `Login`
+   + `LoginFormContainer`
  + `/register`
-   + `Register`
+   + `RegistrationFormContainer`
  + `/channels/@me`
    + `DMIndex`
  + `/channels/@me/:dmId`
@@ -23,6 +23,7 @@
      + `Sidebar`
        + `ServerIndex`
        + `ChannelIndex`
+       + `UserFooter`
  + Of the remaining routes, every route except `/channels/@me` will render
     + `ChatBox`
  + This may all be subject to change
