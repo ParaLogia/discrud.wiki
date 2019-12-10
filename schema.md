@@ -33,6 +33,7 @@
 + `owner_id` references `users`
 + index on `owner_id`
 + `invite_token` is used for a permanent invitation link
++ index on `invite_token, unique: true`
 
 ## `channels`
 
