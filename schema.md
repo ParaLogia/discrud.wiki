@@ -31,7 +31,7 @@
 | datetime  | updated_at   | not null                 |
 
 + `owner_id` references `users`
-+ index on `owner_id`with one channel and two equal members
++ index on `owner_id`
 + `invite_token` is used for a permanent invitation link
 
 ## `channels`
