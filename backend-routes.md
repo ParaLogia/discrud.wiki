@@ -22,7 +22,7 @@
  + `POST /api/servers` - create a new server
  + `PATCH /api/servers/:id` - edit a server
  + `DELETE /api/server/:id` - delete a server
- + `GET /api/servers/search?query=QUERY_STRING` - searches all servers with a given query string
+ + `GET /api/servers/search?query=QUERY_STRING` - searches all servers with a given query string (mini-bonus)
  
 ### `channels`
  + ~~`GET /api/servers/:server_id/channels` - gets all channels of a given server~~
