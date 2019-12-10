@@ -10,7 +10,6 @@
 | string    | email           | not null              |
 | string    | password_digest | not null              |
 | string    | session_token   | not null              |
-| string    | image_url       |                       |
 | datetime  | created_at      | not null              |
 | datetime  | updated_at      | not null              |
 
