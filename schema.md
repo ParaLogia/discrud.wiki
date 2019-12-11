@@ -35,6 +35,20 @@
 + `invite_token` is used for a permanent invitation link
 + index on `invite_token, unique: true`
 
+## `server_memberships`
+
+| data type | column name | details               |
+|-----------|-------------|-----------------------|
+| integer   | id          | not null, primary key |
+| integer   | server_id   | not null, foreign key |
+| integer   | user_id     | not null, foreign key |
+| datetime  | created_at  | not null              |
+| datetime  | updated_at  | not null              |
+
++ `server_id` references `servers`
++ `user_id` references `users`
++ index on `[user_id, server_id], unique: true`
+
 ## `channels`
 
 | data type | column name | details               |
@@ -54,30 +68,40 @@
 | data type | column name | details               |
 |-----------|-------------|-----------------------|
 | integer   | id          | not null, primary key |
-| integer   | channel_id  | not null, foreign key |
 | integer   | author_id   | not null, foreign key |
+| integer   | thread_id   | not null, foreign key |
+| string    | thread_type | not null              |
 | text      | body        | not null              |
 | datetime  | created_at  | not null              |
 | datetime  | updated_at  | not null              |
 
-+ `channel_id` references `channels`
 + `author_id` references `users`
-+ index on `channel_id`
++ `thread` represents a polymorphic association between messages and `channels`/`dm_threads`
 + index on `author_id`
++ index on `[thread_id, thread_ty[e]`
 
-## `memberships`
+## `dm_threads`
 
 | data type | column name | details               |
 |-----------|-------------|-----------------------|
 | integer   | id          | not null, primary key |
-| integer   | server_id   | not null, foreign key |
-| integer   | user_id     | not null, foreign key |
 | datetime  | created_at  | not null              |
 | datetime  | updated_at  | not null              |
 
-+ `server_id` references `servers`
-+ `user_id` references `users`
-+ index on `[user_id, server_id], unique: true`
+## `dm_memberships`
+
+| data type | column name  | details               |
+|-----------|--------------|-----------------------|
+| integer   | id           | not null, primary key |
+| integer   | dm_thread_id | not null, foreign key |
+| integer   | member_id    | not null, foreign key |
+| datetime  | created_at   | not null              |
+| datetime  | updated_at   | not null              |
+
++ `member_id` references `users`
++ `dm_thread_id` references `dm_threads`
++ index on `member_id`
++ index on `dm_thread_id`
 
 ## `invitations` (Bonus 2 only)
 
