@@ -22,8 +22,8 @@
  + `POST /api/servers` - create a new server
  + `PATCH /api/servers/:id` - edit a server
  + `DELETE /api/server/:id` - delete a server
- + `POST /api/servers/:server_id/join` - joins a given server as the current user (creates a server membership)
- + `DELETE /api/memberships/:id` - leaves a given server as the current user (deletes a server membership)
+ + `POST /api/servers/:id/join` - joins a given server as the current user (creates a server membership)
+ + `DELETE /api/servers/:id/leave` - leaves a given server as the current user (deletes a server membership)
  + `GET /api/servers/search?query=QUERY_STRING` - searches all servers with a given query string (mini-bonus)
  
 ### `channels`
@@ -55,3 +55,4 @@
     + `GET /api/servers` -> `GET /api/servers/:id` -> `GET /api/channels/:id/`
     + The additional data sent in `GET /api/servers/` should prevent that
     + Similarly, the additional data in `GET /api/servers/:id` should make switching servers more responsive
+ + I moved the `server_membership`-releated routes to nested routes under `servers`, that way, there's no need for the front end to keep track of `server_memberships` and their `id`s
