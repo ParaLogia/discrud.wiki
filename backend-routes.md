@@ -22,6 +22,8 @@
  + `POST /api/servers` - create a new server
  + `PATCH /api/servers/:id` - edit a server
  + `DELETE /api/server/:id` - delete a server
+ + `POST /api/servers/:server_id/join` - joins a given server as the current user (creates a server membership)
+ + `DELETE /api/memberships/:id` - leaves a given server as the current user (deletes a server membership)
  + `GET /api/servers/search?query=QUERY_STRING` - searches all servers with a given query string (mini-bonus)
  
 ### `channels`
@@ -37,9 +39,9 @@
  + `PATCH /api/messages/:id` - edit a message
  + `DELETE /api/messages/:id` - delete a message
 
-### `memberships`
- + `POST /api/servers/:server_id/memberships` - joins a given server as the current user
- + `DELETE /api/memberships/:id` - leaves a given server as the current user
+### ~~`memberships`~~
+ + ~~`POST /api/servers/:server_id/memberships` - joins a given server as the current user~~
+ + ~~`DELETE /api/memberships/:id` - leaves a given server as the current user~~
 
 ### `invitations` (Bonus 2 only)
  + `POST /api/invitations` - creates an invitation (data includes a user and a server)
