@@ -22,7 +22,8 @@
  + `POST /api/servers` - create a new server
  + `PATCH /api/servers/:id` - edit a server
  + `DELETE /api/server/:id` - delete a server
- + `POST /api/servers/:id/join` - joins a given server as the current user (creates a server membership)
+ + ~~`POST /api/servers/:id/join` - joins a given server as the current user (creates a server membership)~~
+ + `POST /api/servers/join` - joins a given server as the current user (requires invite_token in posted data)
  + `DELETE /api/servers/:id/leave` - leaves a given server as the current user (deletes a server membership)
  + `GET /api/servers/search?query=QUERY_STRING` - searches all servers with a given query string (mini-bonus)
  
