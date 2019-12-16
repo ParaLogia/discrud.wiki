@@ -6,6 +6,7 @@ The following list is meant to keep track of temporary measures or skipped featu
 * Confirmation popups for deleting/leaving a server (priority: low)
 * Prevention against accessing unjoined servers by entering their ids in the url (priority: medium-low) 
 * Animations (priority: medium)
+* Error rendering on server/channel forms (priority: medium)
 
 ## Bugs
 * Tooltips don't work well with a scroll-able server nav. I've spent 1.5 hours debugging, and it's just not working (priority: low)
