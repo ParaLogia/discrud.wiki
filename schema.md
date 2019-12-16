@@ -78,7 +78,7 @@
 + `author_id` references `users`
 + `thread` represents a polymorphic association between messages and `channels`/`dm_threads`
 + index on `author_id`
-+ index on `[thread_id, thread_ty[e]`
++ index on `[thread_id, thread_type]`
 
 ## `dm_threads`
 
