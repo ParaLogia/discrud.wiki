@@ -11,6 +11,7 @@ The following list is meant to keep track of temporary measures or skipped featu
 * ~~Allow server owners to delete all messages on their server~~
 * Editing messages
 * DMs
+* Server/Channel name limitations
 
 ## Bugs
 * Tooltips don't work well with a scroll-able server nav. I've spent 1.5 hours debugging, and it's just not working (priority: low)
