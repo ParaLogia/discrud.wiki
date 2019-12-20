@@ -15,3 +15,4 @@ The following list is meant to keep track of temporary measures or skipped featu
 
 ## Bugs
 * Tooltips don't work well with a scroll-able server nav. I've spent 1.5 hours debugging, and it's just not working (priority: low)
+* Newly joined users should also be sent across sockets (or packaged with the message response)
