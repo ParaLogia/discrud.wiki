@@ -16,7 +16,7 @@
 * `Splash` - render ~~logo and~~ some images (priority: medium-low)
 * ~~Animations (priority: medium)~~
 * Error rendering on server/channel forms (priority: medium-low)
-* Confirmation popups for deleting/leaving a server (priority: low)
+* Confirmation popups for destructive actions (priority: medium)
 * Expanding textareas for chat input (priority: low)
 
 ## Other
