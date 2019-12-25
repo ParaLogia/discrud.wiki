@@ -13,10 +13,10 @@
 ## UI Changes
 * `UserFooter` - render Settings button with dropdown instead of just a Logout button (priority: low)
 * `Splash` - render ~~logo and~~ some images (priority: medium-low)
-* ~~Animations~~ (priority: medium)
+* ~~Animations (priority: medium)~~
 * Error rendering on server/channel forms (priority: medium-low)
 * Confirmation popups for deleting/leaving a server (priority: low)
-* Expanding textareas for chat input
+* Expanding textareas for chat input (priority: low)
 
 ## Other
 * Clear out some messages from redux state to save memory (priority: low)
