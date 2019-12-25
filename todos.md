@@ -1,6 +1,4 @@
-The following list is meant to keep track of temporary measures or skipped features that should be re-visited in later stages.
-
-## Features
+## Planned Features
 * ~~`SessionForm` - demo user login (priority: medium)~~
 * Prevention against accessing unjoined servers by entering their ids in the url (priority: medium-low) 
 * ~~Allow server owners to delete all messages on their server~~
@@ -12,7 +10,7 @@ The following list is meant to keep track of temporary measures or skipped featu
 * Tooltips don't work well with a scroll-able server nav. I've spent 1.5 hours debugging, and it's just not working (priority: low)
 * ~~Unknown users from live chat should be fetched~~
 
-## UI
+## UI Changes
 * `UserFooter` - render Settings button with dropdown instead of just a Logout button (priority: low)
 * `Splash` - render ~~logo and~~ some images (priority: medium-low)
 * ~~Animations~~ (priority: medium)
